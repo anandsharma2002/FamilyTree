@@ -17,7 +17,7 @@ npm run build
 
 ## GitHub Pages
 
-The `main` branch deploys automatically through GitHub Actions. The workflow builds Vite with the `/family-tree-studio/` base path and publishes the `dist` directory.
+The `main` branch deploys automatically through GitHub Actions. The workflow builds Vite with the `/FamilyTree/` base path and publishes the `dist` directory.
 
 ## GitHub MCP for Codex
 
